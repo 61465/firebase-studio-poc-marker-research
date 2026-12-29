@@ -1,0 +1,6 @@
+{
+  "name": "Research PoC Marker Template",
+  "description": "Security research template for Firebase Studio onCreate attribute. Writes a timestamped marker file to workspace home. No network, no credentials, no sensitive operations.",
+  "icon": "https://www.gstatic.com/images/branding/product/2x/firebase_studio_48dp.png",
+  "categories": ["Research"]
+}
